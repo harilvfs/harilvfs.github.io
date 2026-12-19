@@ -18,6 +18,11 @@
       "description": "Free and open-source Nepali (Bikram Sambat) calendar app with BS/AD dates, events, reminders and widgets. Offline, no ads, no tracking"
     },
     {
+      "title": "fwclx",
+      "url": "https://github.com/harilvfs/fwclx",
+      "description": "Cross-distribution Linux cleanup CLI and TUI"
+    },
+    {
       "title": "Arch Wiki",
       "url": "https://github.com/harilvfs/Arch-Wiki",
       "description": "Arch Linux Installation Guide (OCD Edition)"
